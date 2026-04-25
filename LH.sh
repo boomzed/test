@@ -4,7 +4,6 @@ sudo apt install qemu-system-x86-xen -y
 sudo apt install qemu-system-x86 -y
 qemu-img create -f raw 8.img 64G
 wget -O 8.iso 'https://download.neptuneos.com/download/Neptune9-20260314.iso'
-
 curl --silent --show-error http://127.0.0.1:4040/api/tunnels | sed -nE 's/.*public_url":"tcp:..([^"]*).*/\1/p'
 sudo qemu-system-x86_64 \
   -m 8G \
